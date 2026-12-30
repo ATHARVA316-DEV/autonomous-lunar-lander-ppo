@@ -1,0 +1,5 @@
+gymnasium[box2d]>=1.0.0
+stable-baselines3[extra]>=2.4.0
+matplotlib>=3.8.0
+imageio>=2.34.0
+pillow>=10.0.0
